@@ -152,7 +152,7 @@ FLASK_DEBUG = False                  # Debug mode
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Python 3.10+**
 - **Flask** — Web dashboard
@@ -163,7 +163,7 @@ FLASK_DEBUG = False                  # Debug mode
 
 ---
 
-## 👤 Author
+##  Author
 
 **Cleveland Henry Lore**  
 Nairobi, Kenya  
